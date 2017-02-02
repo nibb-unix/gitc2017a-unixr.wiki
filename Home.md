@@ -44,7 +44,7 @@ R
 * [R japanese Wiki] (http://www.okada.jp.org/RWiki/)
  - R日本語Wiki
 * [Try R] (http://tryr.codeschool.com/levels/1/challenges/3)
- - R自習サイト
+ - R自習サイト（予習におすすめ）
 
 次世代シーケンサー解析コマンド
 * [bowtie2] (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
@@ -58,8 +58,6 @@ R
 
 自習による発展学習の参考に。
 
-* [bash クックブック] (https://www.oreilly.co.jp/books/9784873113760/)
-   - bash の実用テクニック
 * [入門UNIXシェルプログラミング] (http://www.sbcr.jp/products/4797321946.html)
  - 高度なシェルスクリプト作成を目指す方に
 * [Rによる統計解析] (https://estore.ohmsha.co.jp/titles/978427406757P)

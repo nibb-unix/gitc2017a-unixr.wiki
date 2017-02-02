@@ -86,6 +86,6 @@ FASTQフォーマットは、次世代シーケンサーの出力するシーケ
 ### お問い合わせ
 質問は以下のメールアドレスまで。
 
-training16@nibb.ac.jp
+nibb-gitc@nibb.ac.jp
 
 以上

@@ -18,7 +18,7 @@
 
 ## 講義資料
 
-カラー版PDF
+<!-- カラー版PDF
 
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/1_UNIX_2016b.pdf)
 * [R入門](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/2_R.pdf)
@@ -27,15 +27,15 @@
 * [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/5_text.pdf)
 * [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/6_bias4.pdf)
 * [演習問題](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/exercise.pdf)
-* [解答・解説](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/answer.pdf)
+* [解答・解説](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/answer.pdf) -->
 
 
 ## UNIX 環境の構築に関する資料
 
 PDF
 
-* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_osx.pdf)
-* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/unix_env_windows.pdf)
+* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/unix_env_osx.pdf)
+* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/unix_env_windows.pdf)
 
 ## Web links
 R

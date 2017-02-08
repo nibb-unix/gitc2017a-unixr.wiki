@@ -27,7 +27,7 @@ ls, cd, mkdir, pwd,
 
 コースではR初心者向けの講義を行います。Rについての前提知識は不要ですが、以下の手順を実行した上で参加して下さい。その際、必要に応じて予習用テキストを参照して下さい。
 
-https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/Rintro_for_prep.pdf[R入門（予習用）]
+https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/Rintro_intro.pdf[R入門（予習用）]
 
 . （まだの方は）あなたのマシンにRをインストールして下さい。
 +

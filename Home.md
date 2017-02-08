@@ -17,6 +17,7 @@
 [[program|program]] 
 
 ## 講義資料
+* [UNIX基本コマンド](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/1_UNIX_2017a.pdf)
 
 <!-- カラー版PDF
 

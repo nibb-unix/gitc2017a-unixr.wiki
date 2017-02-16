@@ -17,7 +17,10 @@
 [[program|program]] 
 
 ## 講義資料
+#### 2/23分
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/1_UNIX_2017a.pdf)
+* [エディタとスクリプト](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/EmacsEditor.pdf)
+* [R入門](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/R.pdf)
 
 <!-- カラー版PDF
 

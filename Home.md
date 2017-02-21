@@ -22,6 +22,9 @@
 * [エディタとスクリプト](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/EmacsEditor.pdf)
 * [R入門](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/R.pdf)
 
+#### 2/24分
+* [NGS基本データフォーマットとクオリティコントロール](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/format.pdf)
+
 <!-- カラー版PDF
 
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/1_UNIX_2016b.pdf)

@@ -30,3 +30,6 @@ Macの日本語キーボードで入力する場合、optionキー+"¥" で入�
 
 <pre>cancer &lt;- read.table("lung_cancer.txt", sep="   ", header=T, row.names=1)</pre>
 
+* テキスト67ページ　（（参考）plotのオプション）　下から3行目
+    * 誤：　plot(par)
+    * 正：　help(par)

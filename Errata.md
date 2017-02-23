@@ -4,3 +4,7 @@
 * テキスト47ページ　（実習）
     * 誤：　$ emacs xxxxxxxxx
     * 正：　$ emacs 1433T_HUMAN.sprot
+
+* テキスト67ページ　（（参考）plotのオプション）　下から3行目
+    * 誤：　plot(par)
+    * 正：　help(par)

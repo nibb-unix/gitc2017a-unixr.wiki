@@ -83,3 +83,6 @@ R
 
 ## 正誤表
 * [[正誤表|Errata]]
+
+## アンケート
+* [アンケートにお答えください](https://goo.gl/forms/cqUdVibzjNEJRCz13)

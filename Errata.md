@@ -41,4 +41,9 @@ Macの日本語キーボードで入力する場合、optionキー+"¥" で入�
 ファイルを送信するには送信先のユーザー名とホスト名が必要です。下記のように直してください。
 <pre>$ scp -r 7_bias <i>username</i>@bias4.nibb.ac.jp:</pre>
 
+## 復習問題1 UNIX基本コマンド　*8
 
+誤：　SYYM_DROME.sprot
+
+正：　2A5G_MOUSE.sprot
+　　

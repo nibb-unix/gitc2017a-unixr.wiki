@@ -25,15 +25,11 @@ copyfile を newfile と読み替えてください。
 * p72 データフレームの読み込み(1)<br>
 <pre> scan(file, what = "", sep = sep, quote = quote, nlines = 1, quiet = TRUE,  でエラー: 
    'sep' の値が不正です: 1 バイトでなくてはなりません </pre>
-このようなエラーが出る場合、 sep="（タブ）"　のクォーテーションの中身が間違っています。<br>
-テキストには￥t（円マークとt）になっていますが、実際には”バックスラッシュ＋t”となります。<br>
+このようなエラーが出る場合、sep="（タブ）"のクォーテーションの中身が間違っています。<br>
+テキストに￥t（円マークとt）になっていますが、実際には”バックスラッシュ＋t”となります。<br>
 Macの日本語キーボードで入力する場合、optionキー+"¥" で入力できます。
-
 <pre>cancer &lt;- read.table("lung_cancer.txt", sep="\t", header=T, row.names=1)</pre>
-
 もしくは、エディタを使用して「tabキー」を押してタブ空白を入れてください。(sepに入れられているのはtabキーによる空白です。)
-
 <pre>cancer &lt;- read.table("lung_cancer.txt", sep="   ", header=T, row.names=1)</pre>
-
 恒常的に設定するには、メニュー右上のひらがな/英字 をクリック、「環境設定を表示」を選択、
 「入力文字」の「JISキーボードの¥キーで入力する文字」を「\（バックスラッシュ）」に変更

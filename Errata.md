@@ -17,6 +17,11 @@ copyfile を newfile と読み替えてください。
 
 ## R入門
 
+* p67　（参考）plotのオプション　<br>
+　下から3行目<br>
+    * 誤：　plot(par)
+    * 正：　help(par)
+
 ・p72 データフレームの読み込み(1)<br>
 <pre> scan(file, what = "", sep = sep, quote = quote, nlines = 1, quiet = TRUE,  でエラー: 
    'sep' の値が不正です: 1 バイトでなくてはなりません </pre>
@@ -30,6 +35,3 @@ Macの日本語キーボードで入力する場合、optionキー+"¥" で入�
 
 <pre>cancer &lt;- read.table("lung_cancer.txt", sep="   ", header=T, row.names=1)</pre>
 
-* テキスト67ページ　（（参考）plotのオプション）　下から3行目
-    * 誤：　plot(par)
-    * 正：　help(par)

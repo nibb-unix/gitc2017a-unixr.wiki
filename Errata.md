@@ -2,16 +2,16 @@
 
 ## UNIX基本コマンド
 
-・p21 実習15<br>
+* p21 実習15<br>
 copyfile を newfile と読み替えてください。
 
 ## エディタとスクリプト
 
-・p47 実習<br>
+* p47 実習<br>
 3) では "emacs 1433T_HUMAN.sprot" と入力する。<br>
 4) では、別名を "test.txt" とする。<br>
 
-・p56 example4.sh <br>
+* p56 example4.sh <br>
 入力するソースの１行目に以下を追加してください。<br>
 　<pre>#!/bin/sh</pre>
 
@@ -22,7 +22,7 @@ copyfile を newfile と読み替えてください。
     * 誤：　plot(par)
     * 正：　help(par)
 
-・p72 データフレームの読み込み(1)<br>
+* p72 データフレームの読み込み(1)<br>
 <pre> scan(file, what = "", sep = sep, quote = quote, nlines = 1, quiet = TRUE,  でエラー: 
    'sep' の値が不正です: 1 バイトでなくてはなりません </pre>
 このようなエラーが出る場合、 sep="（タブ）"　のクォーテーションの中身が間違っています。<br>

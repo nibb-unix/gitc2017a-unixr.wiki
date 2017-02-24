@@ -85,4 +85,4 @@ R
 * [[正誤表|Errata]]
 
 ## アンケート
-* [アンケートにお答えください](https://goo.gl/forms/cqUdVibzjNEJRCz13)
+* [アンケートにご協力ください](https://goo.gl/forms/cqUdVibzjNEJRCz13)
